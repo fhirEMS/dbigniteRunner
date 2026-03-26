@@ -1,0 +1,155 @@
+{
+  "resourceType": "Bundle",
+  "id": "f6bec747-608f-47b1-b751-ab5d61296a1a",
+  "meta": {
+    "lastUpdated": "2026-03-25T00:00:00.000Z"
+  },
+  "type": "collection",
+  "timestamp": "2026-03-25T00:00:00.000Z",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:b729fcb3-d5da-42d9-b525-30e51b0ddbd3",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "b729fcb3-d5da-42d9-b525-30e51b0ddbd3",
+        "meta": {
+          "profile": [
+            "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient|6.1.0"
+          ]
+        },
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/us/core/StructureDefinition/us-core-race",
+            "extension": [
+              {
+                "url": "ombCategory",
+                "valueCoding": {
+                  "system": "urn:oid:2.16.840.1.113883.6.238",
+                  "code": "2028-9",
+                  "display": "Asian"
+                }
+              },
+              {
+                "url": "text",
+                "valueString": "Asian"
+              }
+            ]
+          },
+          {
+            "url": "http://hl7.org/fhir/us/core/StructureDefinition/us-core-ethnicity",
+            "extension": [
+              {
+                "url": "ombCategory",
+                "valueCoding": {
+                  "system": "urn:oid:2.16.840.1.113883.6.238",
+                  "code": "2135-2",
+                  "display": "Hispanic or Latino"
+                }
+              },
+              {
+                "url": "detailed",
+                "valueCoding": {
+                  "system": "urn:oid:2.16.840.1.113883.6.238",
+                  "code": "2182-4",
+                  "display": "Cuban"
+                }
+              },
+              {
+                "url": "text",
+                "valueString": "Hispanic or Latino"
+              }
+            ]
+          },
+          {
+            "url": "http://hl7.org/fhir/us/core/StructureDefinition/us-core-birthsex",
+            "valueCode": "F"
+          }
+        ],
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical Record Number"
+                }
+              ]
+            },
+            "system": "http://clinic.example.org/identifiers",
+            "value": "MRN0100024"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Nguyen",
+            "given": [
+              "Samantha",
+              "V"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "(704) 905-5982",
+            "use": "home"
+          },
+          {
+            "system": "phone",
+            "value": "(214) 712-9847",
+            "use": "mobile"
+          },
+          {
+            "system": "email",
+            "value": "samantha.nguyen11@example.com",
+            "use": "home"
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1957-09-30",
+        "address": [
+          {
+            "use": "home",
+            "type": "both",
+            "line": [
+              "1881 Highland Ave"
+            ],
+            "city": "Albuquerque",
+            "state": "NM",
+            "postalCode": "87101",
+            "country": "US"
+          }
+        ],
+        "maritalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-MaritalStatus",
+              "code": "M",
+              "display": "Married"
+            }
+          ],
+          "text": "Married"
+        },
+        "communication": [
+          {
+            "language": {
+              "coding": [
+                {
+                  "system": "urn:ietf:bcp:47",
+                  "code": "en",
+                  "display": "English"
+                }
+              ],
+              "text": "English"
+            },
+            "preferred": true
+          }
+        ]
+      }
+    }
+  ]
+}

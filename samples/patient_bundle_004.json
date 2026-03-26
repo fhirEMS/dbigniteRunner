@@ -1,0 +1,148 @@
+{
+  "resourceType": "Bundle",
+  "id": "c347f2fb-09ff-429e-add1-89d5153f19f4",
+  "meta": {
+    "lastUpdated": "2026-03-25T00:00:00.000Z"
+  },
+  "type": "collection",
+  "timestamp": "2026-03-25T00:00:00.000Z",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:701277af-942c-428b-8a4d-fa9f62ceb64a",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "701277af-942c-428b-8a4d-fa9f62ceb64a",
+        "meta": {
+          "profile": [
+            "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient|6.1.0"
+          ]
+        },
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/us/core/StructureDefinition/us-core-race",
+            "extension": [
+              {
+                "url": "ombCategory",
+                "valueCoding": {
+                  "system": "urn:oid:2.16.840.1.113883.6.238",
+                  "code": "2106-3",
+                  "display": "White"
+                }
+              },
+              {
+                "url": "text",
+                "valueString": "White"
+              }
+            ]
+          },
+          {
+            "url": "http://hl7.org/fhir/us/core/StructureDefinition/us-core-ethnicity",
+            "extension": [
+              {
+                "url": "ombCategory",
+                "valueCoding": {
+                  "system": "urn:oid:2.16.840.1.113883.6.238",
+                  "code": "2186-5",
+                  "display": "Non Hispanic or Latino"
+                }
+              },
+              {
+                "url": "text",
+                "valueString": "Non Hispanic or Latino"
+              }
+            ]
+          },
+          {
+            "url": "http://hl7.org/fhir/us/core/StructureDefinition/us-core-birthsex",
+            "valueCode": "F"
+          }
+        ],
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical Record Number"
+                }
+              ]
+            },
+            "system": "http://hospital.example.org/patient-ids",
+            "value": "MRN0100004"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Carter",
+            "given": [
+              "Elizabeth",
+              "B"
+            ]
+          },
+          {
+            "use": "nickname",
+            "given": [
+              "Liz"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "(206) 968-5371",
+            "use": "home"
+          },
+          {
+            "system": "email",
+            "value": "elizabeth.carter38@example.com",
+            "use": "home"
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1949-11-01",
+        "address": [
+          {
+            "use": "home",
+            "type": "both",
+            "line": [
+              "2622 Market St"
+            ],
+            "city": "San Jose",
+            "state": "CA",
+            "postalCode": "95101",
+            "country": "US"
+          }
+        ],
+        "maritalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-MaritalStatus",
+              "code": "W",
+              "display": "Widowed"
+            }
+          ],
+          "text": "Widowed"
+        },
+        "communication": [
+          {
+            "language": {
+              "coding": [
+                {
+                  "system": "urn:ietf:bcp:47",
+                  "code": "en",
+                  "display": "English"
+                }
+              ],
+              "text": "English"
+            },
+            "preferred": true
+          }
+        ]
+      }
+    }
+  ]
+}

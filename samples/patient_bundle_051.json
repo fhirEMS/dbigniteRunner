@@ -1,0 +1,200 @@
+{
+  "resourceType": "Bundle",
+  "id": "49dbbda1-273e-4bc5-8db7-635e6855ca0d",
+  "meta": {
+    "lastUpdated": "2026-03-25T00:00:00.000Z"
+  },
+  "type": "collection",
+  "timestamp": "2026-03-25T00:00:00.000Z",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:32473b16-a522-4d5e-a95d-f64922b77f59",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "32473b16-a522-4d5e-a95d-f64922b77f59",
+        "meta": {
+          "profile": [
+            "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient|6.1.0"
+          ]
+        },
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/us/core/StructureDefinition/us-core-race",
+            "extension": [
+              {
+                "url": "ombCategory",
+                "valueCoding": {
+                  "system": "urn:oid:2.16.840.1.113883.6.238",
+                  "code": "2054-5",
+                  "display": "Black or African American"
+                }
+              },
+              {
+                "url": "text",
+                "valueString": "Black or African American"
+              }
+            ]
+          },
+          {
+            "url": "http://hl7.org/fhir/us/core/StructureDefinition/us-core-ethnicity",
+            "extension": [
+              {
+                "url": "ombCategory",
+                "valueCoding": {
+                  "system": "urn:oid:2.16.840.1.113883.6.238",
+                  "code": "2186-5",
+                  "display": "Non Hispanic or Latino"
+                }
+              },
+              {
+                "url": "text",
+                "valueString": "Non Hispanic or Latino"
+              }
+            ]
+          },
+          {
+            "url": "http://hl7.org/fhir/us/core/StructureDefinition/us-core-birthsex",
+            "valueCode": "M"
+          },
+          {
+            "url": "http://hl7.org/fhir/us/core/StructureDefinition/us-core-genderIdentity",
+            "valueCodeableConcept": {
+              "coding": [
+                {
+                  "system": "http://snomed.info/sct",
+                  "code": "446141000124107",
+                  "display": "Identifies as Female"
+                }
+              ]
+            }
+          }
+        ],
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical Record Number"
+                }
+              ]
+            },
+            "system": "http://clinic.example.org/identifiers",
+            "value": "MRN0100051"
+          },
+          {
+            "use": "official",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "SS",
+                  "display": "Social Security Number"
+                }
+              ]
+            },
+            "system": "http://hl7.org/fhir/sid/us-ssn",
+            "value": "492-82-1530"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Nelson",
+            "given": [
+              "David",
+              "U"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "(704) 579-7095",
+            "use": "home"
+          },
+          {
+            "system": "phone",
+            "value": "(312) 787-3255",
+            "use": "mobile"
+          },
+          {
+            "system": "email",
+            "value": "david.nelson51@example.com",
+            "use": "home"
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1976-06-10",
+        "address": [
+          {
+            "use": "home",
+            "type": "both",
+            "line": [
+              "8407 Pine Rd"
+            ],
+            "city": "Memphis",
+            "state": "TN",
+            "postalCode": "38101",
+            "country": "US"
+          }
+        ],
+        "maritalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-MaritalStatus",
+              "code": "M",
+              "display": "Married"
+            }
+          ],
+          "text": "Married"
+        },
+        "communication": [
+          {
+            "language": {
+              "coding": [
+                {
+                  "system": "urn:ietf:bcp:47",
+                  "code": "tl",
+                  "display": "Tagalog"
+                }
+              ],
+              "text": "Tagalog"
+            },
+            "preferred": true
+          }
+        ],
+        "contact": [
+          {
+            "relationship": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+                    "code": "E"
+                  }
+                ]
+              }
+            ],
+            "name": {
+              "family": "King",
+              "given": [
+                "Gary"
+              ]
+            },
+            "telecom": [
+              {
+                "system": "phone",
+                "value": "(206) 320-5288",
+                "use": "home"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

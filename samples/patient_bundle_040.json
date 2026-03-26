@@ -1,0 +1,188 @@
+{
+  "resourceType": "Bundle",
+  "id": "52b9576a-b313-4c70-b845-956c98afa89d",
+  "meta": {
+    "lastUpdated": "2026-03-25T00:00:00.000Z"
+  },
+  "type": "collection",
+  "timestamp": "2026-03-25T00:00:00.000Z",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:ae37f145-7835-4ea9-9a96-af8179ad585a",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "ae37f145-7835-4ea9-9a96-af8179ad585a",
+        "meta": {
+          "profile": [
+            "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient|6.1.0"
+          ]
+        },
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/us/core/StructureDefinition/us-core-race",
+            "extension": [
+              {
+                "url": "ombCategory",
+                "valueCoding": {
+                  "system": "urn:oid:2.16.840.1.113883.6.238",
+                  "code": "2106-3",
+                  "display": "White"
+                }
+              },
+              {
+                "url": "text",
+                "valueString": "White"
+              }
+            ]
+          },
+          {
+            "url": "http://hl7.org/fhir/us/core/StructureDefinition/us-core-ethnicity",
+            "extension": [
+              {
+                "url": "ombCategory",
+                "valueCoding": {
+                  "system": "urn:oid:2.16.840.1.113883.6.238",
+                  "code": "2186-5",
+                  "display": "Non Hispanic or Latino"
+                }
+              },
+              {
+                "url": "text",
+                "valueString": "Non Hispanic or Latino"
+              }
+            ]
+          },
+          {
+            "url": "http://hl7.org/fhir/us/core/StructureDefinition/us-core-birthsex",
+            "valueCode": "M"
+          }
+        ],
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical Record Number"
+                }
+              ]
+            },
+            "system": "http://hospital.example.org/patient-ids",
+            "value": "MRN0100040"
+          },
+          {
+            "use": "official",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "SS",
+                  "display": "Social Security Number"
+                }
+              ]
+            },
+            "system": "http://hl7.org/fhir/sid/us-ssn",
+            "value": "213-46-8972"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Hernandez",
+            "given": [
+              "Charles",
+              "Y"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "(408) 246-4612",
+            "use": "home"
+          },
+          {
+            "system": "phone",
+            "value": "(615) 256-1125",
+            "use": "mobile"
+          },
+          {
+            "system": "email",
+            "value": "charles.hernandez28@example.com",
+            "use": "home"
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1995-06-06",
+        "address": [
+          {
+            "use": "home",
+            "type": "both",
+            "line": [
+              "1337 Lake Dr"
+            ],
+            "city": "Houston",
+            "state": "TX",
+            "postalCode": "77001",
+            "country": "US"
+          }
+        ],
+        "maritalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-MaritalStatus",
+              "code": "W",
+              "display": "Widowed"
+            }
+          ],
+          "text": "Widowed"
+        },
+        "communication": [
+          {
+            "language": {
+              "coding": [
+                {
+                  "system": "urn:ietf:bcp:47",
+                  "code": "en",
+                  "display": "English"
+                }
+              ],
+              "text": "English"
+            },
+            "preferred": true
+          }
+        ],
+        "contact": [
+          {
+            "relationship": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+                    "code": "C"
+                  }
+                ]
+              }
+            ],
+            "name": {
+              "family": "Ramirez",
+              "given": [
+                "Catherine"
+              ]
+            },
+            "telecom": [
+              {
+                "system": "phone",
+                "value": "(602) 589-9725",
+                "use": "home"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

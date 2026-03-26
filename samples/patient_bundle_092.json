@@ -1,0 +1,161 @@
+{
+  "resourceType": "Bundle",
+  "id": "73672b83-a8cb-4e0d-ba81-e847f58f2fbe",
+  "meta": {
+    "lastUpdated": "2026-03-25T00:00:00.000Z"
+  },
+  "type": "collection",
+  "timestamp": "2026-03-25T00:00:00.000Z",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:e54c2bb4-e554-425f-8d59-c31265793972",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "e54c2bb4-e554-425f-8d59-c31265793972",
+        "meta": {
+          "profile": [
+            "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient|6.1.0"
+          ]
+        },
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/us/core/StructureDefinition/us-core-race",
+            "extension": [
+              {
+                "url": "ombCategory",
+                "valueCoding": {
+                  "system": "urn:oid:2.16.840.1.113883.6.238",
+                  "code": "2106-3",
+                  "display": "White"
+                }
+              },
+              {
+                "url": "text",
+                "valueString": "White"
+              }
+            ]
+          },
+          {
+            "url": "http://hl7.org/fhir/us/core/StructureDefinition/us-core-ethnicity",
+            "extension": [
+              {
+                "url": "ombCategory",
+                "valueCoding": {
+                  "system": "urn:oid:2.16.840.1.113883.6.238",
+                  "code": "2186-5",
+                  "display": "Non Hispanic or Latino"
+                }
+              },
+              {
+                "url": "text",
+                "valueString": "Non Hispanic or Latino"
+              }
+            ]
+          },
+          {
+            "url": "http://hl7.org/fhir/us/core/StructureDefinition/us-core-birthsex",
+            "valueCode": "M"
+          }
+        ],
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical Record Number"
+                }
+              ]
+            },
+            "system": "http://clinic.example.org/identifiers",
+            "value": "MRN0100092"
+          },
+          {
+            "use": "official",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "SS",
+                  "display": "Social Security Number"
+                }
+              ]
+            },
+            "system": "http://hl7.org/fhir/sid/us-ssn",
+            "value": "480-26-5403"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Nelson",
+            "given": [
+              "Joshua",
+              "X"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "(713) 989-1480",
+            "use": "home"
+          },
+          {
+            "system": "phone",
+            "value": "(614) 478-9582",
+            "use": "mobile"
+          },
+          {
+            "system": "email",
+            "value": "joshua.nelson92@example.com",
+            "use": "home"
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1999-01-14",
+        "address": [
+          {
+            "use": "home",
+            "type": "both",
+            "line": [
+              "1957 Main St"
+            ],
+            "city": "Jacksonville",
+            "state": "FL",
+            "postalCode": "32099",
+            "country": "US"
+          }
+        ],
+        "maritalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-MaritalStatus",
+              "code": "S",
+              "display": "Never Married"
+            }
+          ],
+          "text": "Never Married"
+        },
+        "communication": [
+          {
+            "language": {
+              "coding": [
+                {
+                  "system": "urn:ietf:bcp:47",
+                  "code": "es",
+                  "display": "Spanish"
+                }
+              ],
+              "text": "Spanish"
+            },
+            "preferred": true
+          }
+        ]
+      }
+    }
+  ]
+}
